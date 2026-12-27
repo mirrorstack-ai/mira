@@ -1,0 +1,12 @@
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to do? / 你想做到什麼？
+      description: Tell us about the task, not only the button. / 說說你要完成的事，不只是想要哪個按鈕。
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today? / 現在怎麼做？

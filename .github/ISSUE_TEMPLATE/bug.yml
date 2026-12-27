@@ -1,0 +1,42 @@
+name: Bug report / 回報問題
+description: Something does not work as it should. / 有東西不能正常使用。
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please leave out passwords, keys and customer data.
+        Issue 是公開的，請不要貼上密碼、金鑰或客戶資料。
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where / 在哪裡
+      options:
+        - Mira
+        - Website / 網站
+        - Account and login / 帳號和登入
+        - SDK
+        - CLI
+        - Something else / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened / 發生什麼事
+      description: What you did, what you saw, and what you expected. / 你做了什麼、看到什麼、原本以為會怎樣。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it again / 怎麼重現
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: input
+    id: device
+    attributes:
+      label: Device, browser or version / 裝置、瀏覽器或版本
+      placeholder: iPhone 17, Safari
