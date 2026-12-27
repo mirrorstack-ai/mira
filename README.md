@@ -26,6 +26,7 @@ You can write in English or in Chinese.
 
 Apache-2.0:
 
+- [mira-skills](https://github.com/mirrorstack-ai/mira-skills): the Skill that teaches your AI to write modules
 - [app-module-sdk](https://github.com/mirrorstack-ai/app-module-sdk): Go SDK for building modules
 - [mirrorstack-cli](https://github.com/mirrorstack-ai/mirrorstack-cli): start, run and deploy a module
 - [app-module-client](https://github.com/mirrorstack-ai/app-module-client): typed client for calling modules

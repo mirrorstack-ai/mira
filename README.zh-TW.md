@@ -26,6 +26,7 @@ Mira 由 [MirrorStack](https://mirrorstack.ai) 開發，目前是邀請制的搶
 
 Apache-2.0：
 
+- [mira-skills](https://github.com/mirrorstack-ai/mira-skills)：教你的 AI 寫模組的 Skill
 - [app-module-sdk](https://github.com/mirrorstack-ai/app-module-sdk)：開發模組用的 Go SDK
 - [mirrorstack-cli](https://github.com/mirrorstack-ai/mirrorstack-cli)：建立、執行和部署模組
 - [app-module-client](https://github.com/mirrorstack-ai/app-module-client)：呼叫模組用的型別客戶端
